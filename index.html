@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Yiyi, tienes un regalo</title>
+<meta property="og:title" content="Yiyi, tienes un regalo"><meta property="og:description" content="Un mensaje de tu amigo invisible"><meta property="og:image" content="https://rodolflopez-cpu.github.io/tu-regalo/portada.jpg">
+<style>html,body{margin:0;height:100%;background:#0a2036}body{display:grid;place-items:center;height:100dvh;overflow:hidden}
+video{height:100dvh;max-width:100vw;object-fit:contain;display:block}
+button{position:fixed;left:50%;bottom:9vh;transform:translateX(-50%);font:800 1.35rem system-ui,sans-serif;white-space:nowrap;color:#2a2320;background:#ffd479;border:0;border-radius:99px;padding:1em 1.6em;box-shadow:0 8px 30px #0008;cursor:pointer}
+button:focus-visible{outline:4px solid #fff}[hidden]{display:none}</style></head>
+<body><video id="v" src="regalo.mp4" poster="portada.jpg" playsinline preload="auto"></video><button id="b">🎁 Abrir mi regalo</button>
+<script>const v=document.getElementById('v'),b=document.getElementById('b');
+b.onclick=()=>{b.hidden=true;v.controls=true;v.currentTime=0;v.play()};
+v.onended=()=>{b.textContent='↻ Ver otra vez';b.hidden=false;v.controls=false}</script></body></html>
